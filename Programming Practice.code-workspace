@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "CSPE-110",
+			"path": "../CSPE-110"
+		},
+		{
+			"name": "CSE111",
+			"path": "../CSE111"
+		}
+	],
+	"settings": {}
+}
